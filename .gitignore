@@ -1,0 +1,9 @@
+.env*
+.vercel/
+node_modules/
+*.log
+serviceAccount*.json
+firebase-service-account*.json
+*-firebase-adminsdk-*.json
+.DS_Store
+Thumbs.db

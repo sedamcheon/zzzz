@@ -1,0 +1,19 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "cafes": {
+      ".read": true,
+      "$cafeId": {
+        ".write": true
+      }
+    },
+    "reports": {
+      ".read": true,
+      "$reportId": {
+        ".write": "newData.hasChildren(['cafeName', 'drinkName', 'currentPrice', 'actualPrice', 'note', 'createdAt', 'checked'])",
+        ".validate": "newData.child('currentPrice').isNumber() && newData.child('actualPrice').isNumber() && newData.child('actualPrice').val() >= 0 && newData.child('actualPrice').val() <= 20000"
+      }
+    }
+  }
+}
